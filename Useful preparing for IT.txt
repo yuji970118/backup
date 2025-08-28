@@ -1,0 +1,14 @@
+------------------------------------------------
+How can I install proxy on local?
+(doing at VPS)
+1. download privoxy
+2. install(https://www.privoxy.org/sf-download-mirror/Win32/4.0.0-1%20%28stable%29/privoxy_setup_4.0.0-1.exe)
+3. change main config listen-addres 127.0.0.1 ==> vsp ip
+4. restart privoxy
+5. enable privoxy in firewall
+(doing at Local)
+6. install smartproxy
+7. add proxy server
+8. "Always Enable" mode
+
+-----------------------------------------------

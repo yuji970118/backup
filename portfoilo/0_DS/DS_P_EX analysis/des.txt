@@ -1,0 +1,18 @@
+Integrated Data Analytics and Visualization for Operational and Research Insights
+
+
+Project Description:
+
+This project is about combining data analysis, visualization, and reporting to enhance decision-making across various domains, including business operations, financial management, and qualitative research. It leverages Power BI, Excel, R, and NVivo to provide actionable insights and support strategic initiatives.
+
+The goal of this project is to track performance, optimize operations, and facilitate informed decision-making by:
+
+Visualizing key metrics such as savings, production volume, and financial performance through interactive dashboards.
+
+Managing large-scale datasets to streamline client outreach, financial tracking, and performance evaluation.
+
+Using statistical modeling and regression analysis to assess data trends and improve forecasting.
+
+Analyzing qualitative research to ensure credibility and transparency in findings, ultimately addressing research questions.
+
+This project integrates various methods to transform raw data into meaningful insights, enabling businesses, researchers, and financial analysts to drive better outcomes. Whether it’s tracking operational efficiency, optimizing resources, or understanding financial performance, this project provides a comprehensive approach to data analytics.

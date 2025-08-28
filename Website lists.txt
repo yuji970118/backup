@@ -1,0 +1,39 @@
+Popular AI website
+###############################################
+https://www.futuretools.io/
+https://theresanaiforthat.com/trending/week/top-50/	
+https://www.toolify.ai/most-used
+https://huggingface.co/spaces?sort=trending
+
+Popular Wordpress website
+###############################################
+
+
+
+
+Modern design website
+###############################################
+-ESIM website
+https://awinstconnect.com/
+
+https://abritec-metrix.com/
+https://www.capterra.com/
+
+Website templates
+###############################################
+https://colorlib.com/
+https://gracethemes.com/
+
+-Saas templates
+https://vercel.com/templates/saas
+https://www.framer.com/marketplace/templates/category/saas/
+https://www.figma.com/community/website-templates/saas
+https://webflow.com/templates/subcategory/software-and-saas-websites
+
+Learn website
+###############################################
+-Microsoft learn
+https://learn.microsoft.com/en-us/
+
+-Google Workspace for developers guide website
+https://developers.google.com/workspace/guides/get-started

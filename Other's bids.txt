@@ -1,0 +1,42 @@
+pkr's bid type
+-------------------------------------------------
+############################################
+I want you to make the bid like this.
+1. greeting
+2. contain who I am and some experience as one sentence
+3. in this section, you don't understand, I mean the important skills as knowhow skills to complete this within 4 sentences, as starting like as "The main technology to solve this:". But this content must not be that the client mentioned.
+and not I can do, I just notice to client because I want this project to complete perfectly. it's must be list
+so my purpose is that the client believe that I am a real expert in this field, and have a good mind about me.
+4. one sentence that I wish this project will be completed perfectly, and If client award me, I do my best and deliver the perfect project.
+5. greeting.
+###############################
+I need to make a bid for this job posting and efficient proposal. 
+-greeting -say who i am - say already have experience 
+-the plan how i make this project (but mostly client don't mentioned) 
+-tell him that I have a suitable skills to your work.
+-write it human-tone, not AI 
+- make it friendly and perfectly 
+-greeting
+#############################################
+
+
+ksh's bid type
+----------------------------------------------------
+#############################################
+As I am a new freelancer on this site,I am very pleasure to take a chance for developing your website.
+But don't worry, I have 5 years experience for development and I can complete this project perfectly whatever you want.
+	
+i need to make a bid for this post and efficient proposal.
+- say already have experience
+- Briefly restate the key goals of the project and Mention any important requirements in 2 sentences.
+- the plan how i make this project in 2 sentences
+- contain my skills in 1 sentence.
+- write it human-tone, not AI
+- make it friendly and simply
+client wants to describe my experience on similar projects. give me within one sentence.
+client wants to indicate the information I need to begin. give me within one sentence.
+client wants to explain why I am the one for the job. give me within one sentence.
+
+In the end I can also change the budget expectation if you feel that it is expensive for you.
+##############################################
+(PS. Add or remove first and last sentences as client's type.)

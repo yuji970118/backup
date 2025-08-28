@@ -1,0 +1,18 @@
+1. study winning bid
+   don't only rely on AI for proposal.
+   you will need to prepare template for each kind of project
+2. check client profile
+   check feedback, budget
+   don't bid on India, pakistan, bangladesh
+   be aware of developers
+3. if client contact you, start from greeting
+   "thank you for your attention", "thank you for reaching out me" ...
+4. show client that you fully understood the project and you have right skills for it shortly
+5. don't send too many messages if client doesn't reply
+6. let client rely you(your skill) through chatting (you can use gpt)
+7. if client propose milestones, you can ask first milestone as small and can confirm client's credit
+   you may say the reason as freelancer fee, so plz don't argue with client about budget
+8. After confirmation, you have to ask about the remaining milestones outside of the site.
+   Show client the progress so he can understand you
+9. it is very important to go through complete process regardless of budget (but bigger than $50 :))
+10. you can post a project and check developers's proposal and reaction to have deep understanding

@@ -1,0 +1,51 @@
+let me explain to start gihub emailing
+
+1. first unzip the archive file
+1.1 replace github token with yours
+
+2. open content.py
+3. replace the name with your outlook account, and replace telegram account with yours
+4. There are 2 templates, and these are only sample, you can generate more template and use your own template
+
+5. install python if it's not installed
+6. check if we can use python in cmd
+if you can't restart vscode
+
+7. make sure there is no space in path
+8. run pip install to setup env
+9 run: python finder.py
+
+as you can see it's usage is as following:
+Usage: script.py <country> <max_followers> <max_repos> [startdate] [enddat
+e] [startPage]
+
+example: 
+python finder.py Indonesia 10 10 2012-01-01
+
+
+after replace your github token, the script scraps github user's emails automatically
+
+it goes to this file.
+it finishes until it gets 1000 github users
+
+
+The next step is to send emails to them:
+YOu can do it after scrapping finishes
+
+But I can show what we should do in next step
+
+
+This time we need to run automation.py
+PLease make suer you have opened outlook mail page
+
+then copy some records to email.txt
+I just updatd the first email to see if emails are really being sent
+
+As you can see it sends emails automatically
+
+If you click somewhere else during it sends email, it stopped
+So you need to wait
+This is why we do this in vps
+
+Now let's check if emails were really sent	
+
